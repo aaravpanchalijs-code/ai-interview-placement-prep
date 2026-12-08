@@ -1,6 +1,6 @@
 # MockInterview
 
-MockInterview is a private interview-preparation platform for students. It combines resume analysis, adaptive AI mock interviews, company-style practice, readiness insights, and daily interview challenges in one workspace.
+MockInterview is an interview-preparation platform for students. It combines resume analysis, adaptive AI mock interviews, company-style practice, readiness insights, and daily interview challenges in one workspace.
 
 ## Product capabilities
 
@@ -20,7 +20,7 @@ AI feedback and readiness categories are practice aids. They are not hiring deci
 - API: Node.js, Express
 - Data: MongoDB with Mongoose
 - AI: Groq API
-- Email: Resend (optional for development; configured for production email delivery)
+- Email: Resend (requires configuration for production email delivery)
 - Hosting: Vercel for the web app; a Node.js host such as Render for the API
 
 ## Run locally
@@ -80,4 +80,4 @@ server/   Express API, MongoDB models, and AI services
 
 ## Ownership and use
 
-This repository is proprietary internship work and is not an open-source project. No license to copy, modify, redistribute, or use this software is granted by this README. Access and use are limited to the project owner and people explicitly authorized by them.
+This repository is publicly visible for project evaluation, but it is proprietary internship work and is not an open-source project. No license to copy, modify, redistribute, or use this software is granted by this README. Access and use are limited to the project owner and people explicitly authorized by them.
