@@ -2,15 +2,10 @@
 
 MockInterview is an interview-preparation platform for students. It combines resume analysis, adaptive AI mock interviews, company-style practice, readiness insights, and daily interview challenges in one workspace.
 
-## Product capabilities
+## Architecture
 
-- Adaptive interviews adjust question difficulty from the candidate’s answers, preserve session context, accept skipped questions, and report progress.
-- Company simulations tailor practice to Google, Amazon, Microsoft, TCS, Infosys, and startup hiring styles.
-- Resume analysis extracts skills and recommendations from PDF or text resumes.
-- Placement readiness combines resume, interview, and profile signals into a score, category, strengths, gaps, roadmap, and history.
-- Daily challenges cover technical, HR, aptitude, and domain topics, with AI feedback, points, streaks, achievements, and a weekly leaderboard.
-- Account security includes email verification, password reset and strength rules, login lockout, active-session management, and activity history.
-- Role-based access separates student, mentor, and administrator pages and API permissions.
+<img width="2670" height="1762" alt="image" src="https://github.com/user-attachments/assets/e31d8f56-28ed-44fc-8953-651ef49bd857" />
+
 
 AI feedback and readiness categories are practice aids. They are not hiring decisions or guarantees of placement.
 
